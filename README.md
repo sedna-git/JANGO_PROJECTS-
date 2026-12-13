@@ -131,7 +131,7 @@ http://127.0.0.1:8000/
 
 ## 👩‍💻 Developer
 
-**Created by:** [Your Name]
+**Created by:** SEDNA MAJIDI
 
 This project was developed as a learning project to practice Django development, HTML, CSS, and UI/UX design.
 
